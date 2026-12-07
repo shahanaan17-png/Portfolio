@@ -1,0 +1,100 @@
+*{
+    margin: 0;
+     padding: 0;
+}
+.navbar{
+    background-color:rgb(39, 39, 57);
+    color: white;
+    display: flex;
+    align-items: center;
+    padding-left: 30px ;
+    justify-content: flex-end;
+    position: sticky;
+}
+.items{
+    display: flex;
+    gap: 50px;
+    padding:20px;
+    margin-left: auto;
+    font-size: large;
+    align-items: center;
+    position: sticky;
+}
+.bio{
+    padding: 30px;
+    flex-direction: column;
+    display: flex;
+    padding-top: 20px;
+    background-color:rgb(19, 19, 65);
+    color:white;
+}
+.web{
+    color: blue;
+}
+img{
+    width: 120px;
+    height: 120px;
+    padding: 10px;
+    display: flex;
+    text-align: center;
+    padding-left: 500px;
+    position: relative;
+    bottom: 100px;
+    justify-content: flex-end;
+
+}
+button{
+    width: 100px;
+    background-color: rgb(73, 52, 237);
+    color:white;
+    margin-left: 100px;
+    border-radius: 30px;
+    padding: 5px;
+    margin-top: -60px;
+}
+.button2{
+    color:rgb(25, 22, 174);
+    background-color:white;
+    border-radius: 30px;
+    margin-bottom: 10px;
+    margin-left:-15px;
+    margin-top: -33px;
+}
+.About{
+    color: blue;
+    margin: 50px;
+}
+.nav3{
+    color: black;
+    margin: 50px;
+    margin-bottom: 60px;
+}
+.Skills{
+    text-align: center;
+    color:rgb(68, 148, 68);
+    background-color:rgba(39,39,57);
+    padding-bottom: 60px;
+    padding: 100px;
+}
+.Skills1{
+    color:white;
+    padding: 10px;
+}
+.Contact{
+    text-align: center;
+    background-color: rgba(229,226,219,0.356);
+    padding: 50px;
+}
+.nav5{
+    text-align: center;
+    background-color: rgba(229,226,219,0.356);
+    padding-left: 10px;
+}
+.input{
+    text-align: center;
+    background-color: rgba(225,237,237,0.934);
+    color: rgb(24, 23, 23);
+    border-radius: 5px;
+    padding: 5px;
+    
+}
